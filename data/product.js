@@ -58,5 +58,45 @@ export const products = [
     category: 'อุปกรณ์เสริม',
     stock: 30,
     features: ['Bluetooth', 'แบตเตอรี่ 1 เดือน', 'ชาร์จ USB-C', 'ปุ่มกดนุ่ม']
+  },
+  {
+    id: 7,
+    name: 'NVIDIA GeForce RTX 5090',
+    price: 70000,
+    description: 'เป็นการ์ดจอระดับเรือธงรุ่นใหม่ล่าสุด (คาดว่าเปิดตัวต้นปี 2025) ที่ชูจุดเด่นหน่วยความจำ GDDR7 ขนาด 32GB ความเร็วสูง ออกแบบมาเพื่อประสิทธิภาพ AI, การเรนเดอร์กราฟิก และการเล่นเกมที่สมจริงที่สุดด้วย Tensor Cores รุ่นที่ 5 และ Ray Tracing Cores รุ่นที่ 4',
+    image: 'https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/graphic-cards/50-series/rtx-5090/geforce-rtx-5090-learn-more-og-1200x630.jpg',
+    category: 'อุปกรณ์เสริม',
+    stock: 30,
+    features: ['สถาปัตยกรรม Blackwell', 'หน่วยความจำ 32GB GDDR7', 'ความเร็วแรม 28 Gbps', 'การเชื่อมต่อ PCIe 5.0 x16']
+  },
+  {
+    id: 8,
+    name: 'Apple Watch Ultra 3 Ocean Band Black',
+    price: 29900,
+    description: 'นาฬิกาสปอร์ตและการผจญภัยที่เหนือชั้นเรือนนี้สร้างมาให้ใช้งานได้ยาวนานด้วยตัวเรือนไทเทเนียมที่แกร่งสุดๆ และหน้าจอผลึกแซฟไฟร์ที่แข็งแรง ทั้งยังทนน้ำที่ระดับ 100 เมตร จึงเหมาะอย่างยิ่งสำหรับการว่ายน้ำ ดำน้ำ และกีฬาทางน้ำความเร็วสูง',
+    image: 'https://www.istudio.store/cdn/shop/files/IMG-18081324_m_jpeg_1.jpg?v=1757477975&width=823',
+    category: 'อุปกรณ์เสริม',
+    stock: 30,
+    features: ['ปุ่มนี้สามารถปรับแต่งได้ตามต้องการ', 'แบตเตอรี่อึด', 'สายชาร์จเร็วแบบแม่เหล็กเป็น USB-C สำหรับ Apple Watch', 'ปุ่มกดนุ่ม']
+  },
+  {
+    id: 9,
+    name: 'Magic Mouse',
+    price: 2490,
+    description: 'เมาส์ไร้สายผิวสัมผัส Multi-Touch ใช้งานลื่นไหล ดีไซน์มินิมอลเข้ากับโต๊ะทำงาน',
+    image: 'https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400',
+    category: 'อุปกรณ์เสริม',
+    stock: 45,
+    features: ['Multi-Touch', 'ชาร์จซ้ำได้', 'เชื่อมต่ออัตโนมัติ', 'น้ำหนักเบา']
+  },
+  {
+    id: 10,
+    name: 'AirPods Pro (รุ่นที่ 2)',
+    price: 8990,
+    description: 'หูฟังตัดเสียงรบกวนอัจฉริยะ ให้คุณภาพเสียงระดับพรีเมียม พร้อมระบบเสียงตามตำแหน่ง',
+    image: 'https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111851_sp880-airpods-Pro-2nd-gen.png',
+    category: 'เครื่องเสียง',
+    stock: 15,
+    features: ['ตัดเสียงรบกวน (ANC)', 'กันน้ำ IPX4', 'เคสชาร์จ MagSafe', 'แบตเตอรี่ 6 ชม.']
   }
 ];
